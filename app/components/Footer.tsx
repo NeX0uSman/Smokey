@@ -1,0 +1,75 @@
+import { Send } from "lucide-react";
+import React from "react";
+
+const Footer = () => {
+  return (
+    <footer className="bg-brandBg border-t border-white/[0.03] pt-24 pb-12">
+      <div className="max-w-7xl mx-auto px-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 border-b border-white/[0.03]">
+          <div className="md:col-span-2 space-y-6">
+            <a
+              href="#"
+              className="text-lg font-extrabold tracking-[0.3em] text-white flex items-center gap-2"
+            >
+              SMOKEY
+              <span className="w-1.5 h-1.5 rounded-full bg-clinicalMint"></span>
+            </a>
+            <p className="text-xs text-brandGray font-light leading-relaxed max-w-sm">
+              Najbardziej sterylny i minimalistyczny koncept vape shopów w
+              aglomeracji poznańskiej.
+            </p>
+            <div className="flex items-center gap-4 text-zinc-500">
+              <a href="#" className="hover:text-white transition-colors">
+                <Send className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <h5 className="text-[10px] font-semibold tracking-widest text-clinicalMint uppercase">
+              SALONY
+            </h5>
+            <ul className="space-y-2 text-xs text-brandGray font-light">
+              <li>Plewiska</li>
+              <li>Dopiewo</li>
+              <li>Stęszew</li>
+              <li>Dąbrówka</li>
+            </ul>
+          </div>
+
+          <div className="space-y-4">
+            <h5 className="text-[10px] font-semibold tracking-widest text-clinicalMint uppercase">
+              KONTAKT
+            </h5>
+            <ul className="space-y-2 text-xs text-brandGray font-light">
+              <li>office@smokeyvape.pl</li>
+              <li>@SmokeySupport (Telegram)</li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Warning TPD */}
+        <div className="my-12 bg-black border border-white/[0.03] p-8 rounded-2xl text-center">
+          <p className="text-xs font-semibold tracking-wide uppercase text-zinc-400">
+            Ostrzeżenie: Wyroby zawierające nikotynę uzależniają. Produkty są
+            przeznaczone tylko dla osób pełnoletnich.
+          </p>
+        </div>
+
+        <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] text-zinc-600 font-light">
+          <p>&copy; 2026 SMOKEY. Wszelkie prawa zastrzeżone.</p>
+          <div className="flex gap-6">
+            <a href="#" className="hover:text-white transition-colors">
+              Polityka Prywatności
+            </a>
+            <a href="#" className="hover:text-white transition-colors">
+              Regulamin
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;

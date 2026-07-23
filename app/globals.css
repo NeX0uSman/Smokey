@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Definicja luksusowych kolorów Smokey */
+  --color-brandBg: #070709;
+  --color-brandCard: #0d0d10;
+  --color-clinicalMint: #e2f9f5;
+  --color-brandGray: #8e8e93;
+
+  /* Cienie i powiązanie z czcionkami z Next.js */
+  --font-sans: var(--font-plus-jakarta), sans-serif;
+  --font-display: var(--font-playfair), serif;
+  
+  --shadow-clinical-glow: 0 0 8px #e2f9f5;
+  --shadow-product-dark: 0 30px 100px rgba(0, 0, 0, 0.85);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Globalne style */
+html {
+  scroll-behavior: smooth;
+  background-color: #070709;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  background-color: #070709;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Tekstura szumu (grain) */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.012;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Chirurgiczny scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c1c22;
+  border-radius: 2px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e2f9f5;
+}
+
+/* Klasa pomocnicza dla poświaty */
+.clinical-glow-bg {
+  background: radial-gradient(
+    circle at center,
+    rgba(226, 249, 245, 0.03) 0%,
+    rgba(7, 7, 9, 0) 70%
+  );
+  filter: blur(140px);
 }
