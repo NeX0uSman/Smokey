@@ -19,7 +19,12 @@ const Footer = () => {
               aglomeracji poznańskiej.
             </p>
             <div className="flex items-center gap-4 text-zinc-500">
-              <a href="#" className="hover:text-white transition-colors">
+              <a
+                href="https://t.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white transition-colors"
+              >
                 <Send className="w-4 h-4" />
               </a>
             </div>
@@ -30,10 +35,10 @@ const Footer = () => {
               SALONY
             </h5>
             <ul className="space-y-2 text-xs text-brandGray font-light">
-              <li>Plewiska</li>
-              <li>Dopiewo</li>
-              <li>Stęszew</li>
-              <li>Dąbrówka</li>
+              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Plewiska</a></li>
+              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Dopiewo</a></li>
+              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Stęszew</a></li>
+              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Dąbrówka</a></li>
             </ul>
           </div>
 
@@ -41,9 +46,26 @@ const Footer = () => {
             <h5 className="text-[10px] font-semibold tracking-widest text-clinicalMint uppercase">
               KONTAKT
             </h5>
+
             <ul className="space-y-2 text-xs text-brandGray font-light">
-              <li>office@smokeyvape.pl</li>
-              <li>@SmokeySupport (Telegram)</li>
+              <li>
+                <a
+                  href="mailto:office@smokeyvape.pl"
+                  className="hover:text-white transition-colors"
+                >
+                  office@smokeyvape.pl
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://t.me/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  @SmokeySupport (Telegram)
+                </a>
+              </li>
             </ul>
           </div>
         </div>

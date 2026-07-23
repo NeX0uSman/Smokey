@@ -27,7 +27,8 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
-  title: "Smokey vapeshop — Estetyka Kontrolowanej Inhalacji",
+  icons:'/smokeylogo.jpg',
+  title: "Smokey Vapeshop",
   description:
     "Najbardziej sterylny i minimalistyczny koncept vape shopów w aglomeracji poznańskiej.",
 };
