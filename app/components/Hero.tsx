@@ -57,7 +57,7 @@ const Hero = () => {
                   <div className="absolute -bottom-4 w-32 h-2 bg-black blur-md opacity-80"></div>
                   
                   {/* Głęboki, matowo-czarny monolit */}
-                    <Image src={"/elfbar.jpg"} alt='vape' width={400} height={100} className='rounded-2xl'/>
+                    <Image src={"/elfbar.jpg"} alt='vape' width={400} height={100} className='rounded-2xl' loading="eager"/>
                 </div>
 
                 {/* Karta produktu - Footer */}
