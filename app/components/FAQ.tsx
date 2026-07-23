@@ -1,17 +1,64 @@
-'use client'
+"use client";
+import { AnimatePresence, motion, type Variants } from "framer-motion";
 import { ArrowRight, Plus } from "lucide-react";
 import React, { useState } from "react";
+
+const faqData = [
+  {
+    id: 1,
+    question: "Czy sprzedaż jest prowadzona wyłącznie dla pełnoletnich?",
+    answer:
+      "Tak. Przestrzegamy polskiego prawa bez wyjątków. Każdy klient w salonach stacjonarnych Smokey musi okazać ważny dokument tożsamości ze zdjęciem potwierdzający pełnoletność.",
+  },
+  {
+    id: 2,
+    question: "W jaki sposób Smokey weryfikuje jakość płynów?",
+    answer:
+      "Współpracujemy wyłącznie z producentami, których produkty przechodzą restrykcyjne testy w niezależnych laboratoriach chemicznych i posiadają pełną certyfikację na rynek Unii Europejskiej.",
+  },
+  {
+    id: 3,
+    question: "Czy urządzenia posiadają fabryczną gwarancję?",
+    answer:
+      "Tak. Wszystkie zakupione u nas pod-systemy i mody objęte są pełnym wsparciem gwarancyjnym. Zachowaj paragon lub potwierdzenie płatności w celu ewentualnego serwisu.",
+  },
+];
+
+const container: Variants = {
+  hidden: {},
+  show: {
+    transition: { staggerChildren: 0.1, delayChildren: 0.1 },
+  },
+};
+
+const item: Variants = {
+  hidden: { opacity: 0, y: 20 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.5, ease: [0.16, 1, 0.3, 1] },
+  },
+};
+
 const FAQ = () => {
-    const [activeFaq, setActiveFaq] = useState<number | null>(null);
+  const [activeFaq, setActiveFaq] = useState<number | null>(null);
+
   const handleFaqToggle = (index: number) => {
     setActiveFaq(activeFaq === index ? null : index);
   };
+
   return (
     <section id="faq" className="py-32 bg-brandBg">
       <div className="max-w-7xl mx-auto px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
           {/* Info o wsparciu */}
-          <div className="lg:col-span-5 space-y-6">
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:col-span-5 space-y-6"
+          >
             <span className="text-[10px] font-bold tracking-[0.3em] text-clinicalMint uppercase">
               [ 04_SUPPORT ]
             </span>
@@ -36,86 +83,62 @@ const FAQ = () => {
                 Zapytaj na Telegramie <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </div>
-          </div>
+          </motion.div>
 
           {/* Akordeon */}
-          <div className="lg:col-span-7 space-y-2">
-            {/* Item 1 */}
-            <div className="border-b border-white/[0.03] pb-4">
-              <button
-                className="w-full flex justify-between items-center py-5 text-left font-semibold hover:text-clinicalMint transition-colors"
-                onClick={() => handleFaqToggle(1)}
-              >
-                <span className="text-sm tracking-wide">
-                  Czy sprzedaż jest prowadzona wyłącznie dla pełnoletnich?
-                </span>
-                <Plus
-                  className={`w-5 h-5 text-zinc-500 transition-transform duration-300 ${activeFaq === 1 ? "rotate-45 text-clinicalMint" : ""}`}
-                />
-              </button>
-              <div
-                className="overflow-hidden transition-all duration-300"
-                style={{ maxHeight: activeFaq === 1 ? "200px" : "0px" }}
-              >
-                <p className="text-xs md:text-sm text-brandGray font-light leading-relaxed pb-4 pt-1">
-                  Tak. Przestrzegamy polskiego prawa bez wyjątków. Każdy klient
-                  w salonach stacjonarnych Smokey musi okazać ważny dokument
-                  tożsamości ze zdjęciem potwierdzający pełnoletność.
-                </p>
-              </div>
-            </div>
+          <motion.div
+            variants={container}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.3 }}
+            className="lg:col-span-7 space-y-2"
+          >
+            {faqData.map((faq) => {
+              const isOpen = activeFaq === faq.id;
+              return (
+                <motion.div
+                  key={faq.id}
+                  variants={item}
+                  className="border-b border-white/[0.03] pb-4"
+                >
+                  <button
+                    className="w-full flex justify-between items-center py-5 text-left font-semibold hover:text-clinicalMint transition-colors"
+                    onClick={() => handleFaqToggle(faq.id)}
+                  >
+                    <span className="text-sm tracking-wide">
+                      {faq.question}
+                    </span>
+                    <motion.div
+                      animate={{ rotate: isOpen ? 45 : 0 }}
+                      transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+                    >
+                      <Plus
+                        className={`w-5 h-5 transition-colors duration-300 ${
+                          isOpen ? "text-clinicalMint" : "text-zinc-500"
+                        }`}
+                      />
+                    </motion.div>
+                  </button>
 
-            {/* Item 2 */}
-            <div className="border-b border-white/[0.03] pb-4">
-              <button
-                className="w-full flex justify-between items-center py-5 text-left font-semibold hover:text-clinicalMint transition-colors"
-                onClick={() => handleFaqToggle(2)}
-              >
-                <span className="text-sm tracking-wide">
-                  W jaki sposób Smokey weryfikuje jakość płynów?
-                </span>
-                <Plus
-                  className={`w-5 h-5 text-zinc-500 transition-transform duration-300 ${activeFaq === 2 ? "rotate-45 text-clinicalMint" : ""}`}
-                />
-              </button>
-              <div
-                className="overflow-hidden transition-all duration-300"
-                style={{ maxHeight: activeFaq === 2 ? "200px" : "0px" }}
-              >
-                <p className="text-xs md:text-sm text-brandGray font-light leading-relaxed pb-4 pt-1">
-                  Współpracujemy wyłącznie z producentami, których produkty
-                  przechodzą restrykcyjne testy w niezależnych laboratoriach
-                  chemicznych i posiadają pełną certyfikację na rynek Unii
-                  Europejskiej.
-                </p>
-              </div>
-            </div>
-
-            {/* Item 3 */}
-            <div className="border-b border-white/[0.03] pb-4">
-              <button
-                className="w-full flex justify-between items-center py-5 text-left font-semibold hover:text-clinicalMint transition-colors"
-                onClick={() => handleFaqToggle(3)}
-              >
-                <span className="text-sm tracking-wide">
-                  Czy urządzenia posiadają fabryczną gwarancję?
-                </span>
-                <Plus
-                  className={`w-5 h-5 text-zinc-500 transition-transform duration-300 ${activeFaq === 3 ? "rotate-45 text-clinicalMint" : ""}`}
-                />
-              </button>
-              <div
-                className="overflow-hidden transition-all duration-300"
-                style={{ maxHeight: activeFaq === 3 ? "200px" : "0px" }}
-              >
-                <p className="text-xs md:text-sm text-brandGray font-light leading-relaxed pb-4 pt-1">
-                  Tak. Wszystkie zakupione u nas pod-systemy i mody objęte są
-                  pełnym wsparciem gwarancyjnym. Zachowaj paragon lub
-                  potwierdzenie płatności w celu ewentualnego serwisu.
-                </p>
-              </div>
-            </div>
-          </div>
+                  <AnimatePresence initial={false}>
+                    {isOpen && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                        className="overflow-hidden"
+                      >
+                        <p className="text-xs md:text-sm text-brandGray font-light leading-relaxed pb-4 pt-1">
+                          {faq.answer}
+                        </p>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </motion.div>
+              );
+            })}
+          </motion.div>
         </div>
       </div>
     </section>

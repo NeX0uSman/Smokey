@@ -1,9 +1,17 @@
+"use client";
+import { motion } from "framer-motion";
 import { Send } from "lucide-react";
 import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="bg-brandBg border-t border-white/[0.03] pt-24 pb-12">
+    <motion.footer
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+      className="bg-brandBg border-t border-white/[0.03] pt-24 pb-12"
+    >
       <div className="max-w-7xl mx-auto px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 border-b border-white/[0.03]">
           <div className="md:col-span-2 space-y-6">
@@ -12,7 +20,7 @@ const Footer = () => {
               className="text-lg font-extrabold tracking-[0.3em] text-white flex items-center gap-2"
             >
               SMOKEY
-              <span className="w-1.5 h-1.5 rounded-full bg-clinicalMint"></span>
+              <span className="w-1.5 h-1.5 rounded-full bg-clinicalMint" />
             </a>
             <p className="text-xs text-brandGray font-light leading-relaxed max-w-sm">
               Najbardziej sterylny i minimalistyczny koncept vape shopów w
@@ -35,10 +43,18 @@ const Footer = () => {
               SALONY
             </h5>
             <ul className="space-y-2 text-xs text-brandGray font-light">
-              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Plewiska</a></li>
-              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Dopiewo</a></li>
-              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Stęszew</a></li>
-              <li className="hover:text-white transition-colors"><a href="#lokalizacje">Dąbrówka</a></li>
+              <li className="hover:text-white transition-colors">
+                <a href="#lokalizacje">Plewiska</a>
+              </li>
+              <li className="hover:text-white transition-colors">
+                <a href="#lokalizacje">Dopiewo</a>
+              </li>
+              <li className="hover:text-white transition-colors">
+                <a href="#lokalizacje">Stęszew</a>
+              </li>
+              <li className="hover:text-white transition-colors">
+                <a href="#lokalizacje">Dąbrówka</a>
+              </li>
             </ul>
           </div>
 
@@ -90,7 +106,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
+    </motion.footer>
   );
 };
 

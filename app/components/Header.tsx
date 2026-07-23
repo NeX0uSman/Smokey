@@ -44,7 +44,7 @@ const Header = () => {
           />
         </motion.a>
 
-        {/* Nawigacja z wymuszonym bardzo małym stopniem pisma i szerokim trackingiem */}
+        {/* Nawigacja*/}
         <nav className="hidden md:flex items-center gap-12 text-[11px] font-semibold tracking-[0.2em]">
           <NavLink href="#kolekcja">KOLEKCJA</NavLink>
           <NavLink href="#manifest">MANIFEST</NavLink>

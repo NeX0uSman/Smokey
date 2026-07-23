@@ -21,19 +21,20 @@ const item = {
 const Hero = () => {
   return (
     <section className="relative w-full h-auto flex items-center justify-center bg-[#070708] overflow-hidden">
-      {/* Rozproszone, bardzo jasne biało-miętowe światło za produktem */}
+      {/*Jasne biało-miętowe światło za produktem */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[750px] h-[750px] rounded-full bg-clinicalMint/[0.03] blur-[140px] pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-8 w-full h-auto md:h-screen flex flex-col justify-between py-24 relative z-10">
+
         {/* Top meta info */}
         <div className="hidden lg:block flex justify-between items-start text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-light mt-10">
           <span>[ Concept 01 — Poznań ]</span>
           <span className="text-right">Aesthetics / High-End Vaping</span>
         </div>
 
-        {/* Central Layout (Surowy podział 50/50) */}
+        {/* Central Layout (50/50) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center my-auto">
-          {/* Lewa kolumna: Tekst z ostrym, luksusowym kontrastem */}
+          {/* Lewa kolumna */}
           <motion.div
             variants={container}
             initial="hidden"
@@ -89,7 +90,7 @@ const Hero = () => {
             </motion.div>
           </motion.div>
 
-          {/* Prawa kolumna: Perfekcyjne studio fotograficzne (Monolityczny produkt) */}
+          {/* Prawa kolumna */}
           <div className="lg:col-span-6 flex justify-center lg:justify-end">
             <motion.div
               initial={{ opacity: 0, scale: 0.92, y: 30 }}
@@ -111,7 +112,7 @@ const Hero = () => {
                 }}
                 className="relative bg-brandCard border border-white/[0.03] rounded-[32px] p-1 flex flex-col justify-between overflow-hidden group shadow-[0_30px_100px_rgba(0,0,0,0.85)]"
               >
-                {/* Ostre, linearne światło studyjne padające z góry */}
+                {/* Swiatło studyjne padające z góry */}
                 <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white/[0.04] to-transparent"></div>
 
                 {/* Karta produktu - Header */}
@@ -122,7 +123,7 @@ const Hero = () => {
                   <span className="w-1.5 h-1.5 rounded-full bg-clinicalMint shadow-[0_0_8px_#E2F9F5]"></span>
                 </div>
 
-                {/* Bryła urządzenia — теперь просто div, без анимации */}
+                {/* Bryła urządzenia */}
                 <div className="my-auto flex justify-center relative">
                   <div className="absolute -bottom-4 w-32 h-2 bg-black blur-md opacity-80"></div>
                   <Image
