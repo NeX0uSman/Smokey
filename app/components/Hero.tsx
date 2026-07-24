@@ -33,7 +33,7 @@ const Hero = () => {
         </div>
 
         {/* Central Layout (50/50) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center my-auto">
+        <div className="grid max-sm:grid-cols-1 grid-cols-2 lg:grid-cols-12 gap-12 items-center my-auto">
           {/* Lewa kolumna */}
           <motion.div
             variants={container}
@@ -151,7 +151,7 @@ const Hero = () => {
         </div>
 
         {/* Bottom CTA & Sklepy */}
-        <div className="flex flex-col sm:flex-row justify-between items-center md:items-start sm:items-center gap-6 border-t border-white/[0.04] pt-8">
+        <div className="flex flex-col sm:flex-row justify-between items-center md:items-start sm:items-center gap-6 md:border-t border-white/[0.04] mt-8 pt-12">
           <motion.div
             variants={container}
             initial="hidden"
