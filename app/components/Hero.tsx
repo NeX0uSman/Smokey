@@ -139,10 +139,10 @@ const Hero = () => {
                 {/* Karta produktu - Footer */}
                 <div className="p-6 border-t border-white/[0.02] flex justify-between items-center z-10">
                   <span className="text-[10px] text-zinc-400 font-light tracking-wide">
-                    ElfBar 04
+                    Elfbar ELFX 2
                   </span>
                   <span className="text-xs font-semibold text-white tracking-wider">
-                    239 PLN
+                    79 PLN
                   </span>
                 </div>
               </motion.div>

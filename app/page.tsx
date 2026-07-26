@@ -7,6 +7,7 @@ import Map from "./components/Map";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 import AgeGate from "./components/DisclaimerBlock";
+import PopularProducts from "./components/PopularProducts";
 
 export default function SmokeyApp() {
   return (
@@ -14,6 +15,7 @@ export default function SmokeyApp() {
       <div className="bg-brandBg text-white text-sm tracking-wide selection:bg-clinicalMint selection:text-black antialiased min-h-screen">
         <Header />
         <Hero />
+        <PopularProducts/>
         <BrandLine />
         <Collection />
         <Manifest />
