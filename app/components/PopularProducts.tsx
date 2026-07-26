@@ -63,7 +63,7 @@ const POPULAR_PRODUCTS: Product[] = [
 
 export default function PopularProducts() {
   return (
-    <section className="py-24 bg-[#0A0A0C] border-b border-white/[0.03] relative overflow-hidden">
+    <section id="popular" className="py-24 bg-[#0A0A0C] border-b border-white/[0.03] relative overflow-hidden">
       <motion.div
         animate={{ opacity: [0.6, 1, 0.6] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
