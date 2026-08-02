@@ -26,10 +26,10 @@ const Hero = () => {
 
       <div className="max-w-7xl mx-auto px-8 w-full h-auto md:h-screen flex flex-col justify-between py-24 relative z-10">
         {/* Top meta info */}
-        <div className="hidden lg:block text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-medium mt-10">
+        <motion.div variants={item} className="hidden lg:block text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-medium mt-10">
           <span>[ CONCEPT 01 — POZNAŃ & OKOLICE ] </span>
           <span className="text-right">AESTHETICS / PREMIUM VAPING</span>
-        </div>
+        </motion.div>
 
         {/* Central Layout (50/50) */}
         <div className="grid max-sm:grid-cols-1 grid-cols-2 lg:grid-cols-12 gap-12 items-center my-auto">
