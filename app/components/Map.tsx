@@ -41,7 +41,7 @@ const Map = () => {
             Aglomeracja Poznańska
           </h2>
         </div>
-        <p className="text-brandGray text-xs md:text-sm font-light max-w-xs leading-relaxed">
+        <p className="text-brandGray text-xs md:text-sm font-normal max-w-xs leading-relaxed">
           Cztery strategiczne lokalizacje. Bezkompromisowo sterylne wnętrza
           salonów.
         </p>
@@ -70,7 +70,7 @@ const Map = () => {
               }`}
             >
               <div>
-                <span className="text-[10px] tracking-widest text-zinc-500 block uppercase font-mono">
+                <span className="text-[12px] tracking-widest text-zinc-500 block uppercase font-mono">
                   Lokalizacja
                 </span>
                 <h4 className="text-base font-semibold mt-1">{salon.name}</h4>
@@ -131,7 +131,7 @@ const Map = () => {
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6 border-t border-white/[0.03]">
                     <div>
-                      <span className="text-[10px] text-zinc-500 uppercase block">
+                      <span className="text-[11px] text-zinc-500 uppercase block">
                         Adres fizyczny
                       </span>
                       <span className="text-sm text-white mt-1.5 block">
@@ -139,7 +139,7 @@ const Map = () => {
                       </span>
                     </div>
                     <div>
-                      <span className="text-[10px] text-zinc-500 uppercase block">
+                      <span className="text-[11px] text-zinc-500 uppercase block">
                         Godziny otwarcia
                       </span>
                       <span className="text-sm text-white mt-1.5 block">

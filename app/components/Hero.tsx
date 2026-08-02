@@ -25,11 +25,10 @@ const Hero = () => {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[750px] h-[750px] rounded-full bg-clinicalMint/[0.03] blur-[140px] pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-8 w-full h-auto md:h-screen flex flex-col justify-between py-24 relative z-10">
-
         {/* Top meta info */}
-        <div className="hidden lg:block flex justify-between items-start text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-light mt-10">
-          <span>[ Concept 01 — Poznań ]</span>
-          <span className="text-right">Aesthetics / High-End Vaping</span>
+        <div className="hidden lg:block text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-medium mt-10">
+          <span>[ CONCEPT 01 — POZNAŃ & OKOLICE ] </span>
+          <span className="text-right">AESTHETICS / PREMIUM VAPING</span>
         </div>
 
         {/* Central Layout (50/50) */}
@@ -117,7 +116,7 @@ const Hero = () => {
 
                 {/* Karta produktu - Header */}
                 <div className="p-6 flex justify-between items-center z-10">
-                  <span className="text-[9px] tracking-[0.25em] text-zinc-500 font-mono">
+                  <span className="text-[10px] tracking-[0.25em] text-zinc-500 font-medium font-mono">
                     SERIES_01
                   </span>
                   <span className="w-1.5 h-1.5 rounded-full bg-clinicalMint shadow-[0_0_8px_#E2F9F5]"></span>
@@ -138,7 +137,7 @@ const Hero = () => {
 
                 {/* Karta produktu - Footer */}
                 <div className="p-6 border-t border-white/[0.02] flex justify-between items-center z-10">
-                  <span className="text-[10px] text-zinc-400 font-light tracking-wide">
+                  <span className="text-[12px] text-zinc-400 tracking-wide font-medium">
                     Elfbar ELFX 2
                   </span>
                   <span className="text-xs font-semibold text-white tracking-wider">
@@ -157,7 +156,7 @@ const Hero = () => {
             initial="hidden"
             animate="show"
             transition={{ delayChildren: 0.6 }}
-            className="md:flex grid grid-cols-2 grid-rows-2 items-center gap-8 md:text-[10px] text-[15px] tracking-[0.25em] text-zinc-500 font-light uppercase"
+            className="md:flex grid grid-cols-2 grid-rows-2 items-center gap-8 md:text-[10px] tracking-[0.25em] text-zinc-500 font-medium uppercase"
           >
             {["Plewiska", "Dopiewo", "Stęszew", "Dąbrówka"].map((city) => (
               <motion.span key={city} variants={item}>

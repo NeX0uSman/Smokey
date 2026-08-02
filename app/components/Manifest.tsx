@@ -94,11 +94,11 @@ const Manifest = () => {
         >
           {pillars.map((pillar) => (
             <motion.div key={pillar.code} variants={fadeUp} className="space-y-3">
-              <span className="text-[10px] font-mono text-zinc-500">
+              <span className="text-[11px] font-mono text-zinc-500">
                 {pillar.code}
               </span>
-              <h4 className="text-sm font-semibold uppercase">{pillar.title}</h4>
-              <p className="text-xs text-zinc-500 font-light leading-relaxed">
+              <h4 className="text-[17px] font-semibold uppercase">{pillar.title}</h4>
+              <p className="text-[13px] text-zinc-500 font-normal leading-relaxed">
                 {pillar.desc}
               </p>
             </motion.div>

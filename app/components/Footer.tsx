@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { Send } from "lucide-react";
+import Image from "next/image";
 import React from "react";
 
 const Footer = () => {
@@ -15,14 +16,23 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 border-b border-white/[0.03]">
           <div className="md:col-span-2 space-y-6">
-            <a
+            <motion.a
               href="#"
-              className="text-lg font-extrabold tracking-[0.3em] text-white flex items-center gap-2"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              transition={{ duration: 0.2 }}
+              className="flex text-lg font-extrabold tracking-[0.3em] text-white items-center gap-2 z-50 w-12"
             >
+              <Image
+                src="/smokeylogo.jpg"
+                alt="logo"
+                width={45}
+                height={45}
+                className="rounded-2xl"
+              />
               SMOKEY
-              <span className="w-1.5 h-1.5 rounded-full bg-clinicalMint" />
-            </a>
-            <p className="text-xs text-brandGray font-light leading-relaxed max-w-sm">
+            </motion.a>
+            <p className="text-[14px] text-brandGray font-light leading-relaxed max-w-sm">
               Najbardziej sterylny i minimalistyczny koncept vape shopów w
               aglomeracji poznańskiej.
             </p>
@@ -39,10 +49,10 @@ const Footer = () => {
           </div>
 
           <div className="space-y-4">
-            <h5 className="text-[10px] font-semibold tracking-widest text-clinicalMint uppercase">
+            <h5 className="text-[14px] font-semibold tracking-widest text-clinicalMint uppercase">
               SALONY
             </h5>
-            <ul className="space-y-2 text-xs text-brandGray font-light">
+            <ul className="space-y-2 text-[14px] text-brandGray font-light">
               <li className="hover:text-white transition-colors">
                 <a href="#lokalizacje">Plewiska</a>
               </li>
@@ -59,11 +69,11 @@ const Footer = () => {
           </div>
 
           <div className="space-y-4">
-            <h5 className="text-[10px] font-semibold tracking-widest text-clinicalMint uppercase">
+            <h5 className="text-[14px] font-semibold tracking-widest text-clinicalMint uppercase">
               KONTAKT
             </h5>
 
-            <ul className="space-y-2 text-xs text-brandGray font-light">
+            <ul className="space-y-2 text-[14px] text-brandGray font-light">
               <li>
                 <a
                   href="mailto:office@smokeyvape.pl"
@@ -94,7 +104,7 @@ const Footer = () => {
           </p>
         </div>
 
-        <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] text-zinc-600 font-light">
+        <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-[14px] text-zinc-600 font-light">
           <p>&copy; 2026 SMOKEY. Wszelkie prawa zastrzeżone.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">

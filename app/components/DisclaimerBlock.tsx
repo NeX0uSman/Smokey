@@ -1,43 +1,56 @@
 "use client";
-import React, { useSyncExternalStore } from "react";
+import React, {
+  useEffect,
+  useLayoutEffect,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import PageSkeleton from "./PageSkeleton";
 
-const STORAGE_KEY = "smokey_age_verified";
-const LOCAL_EVENT = "smokey_age_verified_change";
-
-function subscribe(callback: () => void) {
-  window.addEventListener("storage", callback);
-  window.addEventListener(LOCAL_EVENT, callback);
-  return () => {
-    window.removeEventListener("storage", callback);
-    window.removeEventListener(LOCAL_EVENT, callback);
-  };
-}
-
-function getSnapshot() {
-  return localStorage.getItem(STORAGE_KEY) === "true";
-}
-
-function getServerSnapshot() {
-  return false;
-}
-
-function useVerified() {
-  return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
-}
-
 const AgeGate = ({ children }: { children: React.ReactNode }) => {
-  const verified = useVerified();
-  const [declined, setDeclined] = React.useState(false);
+  const [verified, setVerified] = useState(false);
+  const [declined, setDeclined] = useState(false);
+  const [loaded, setLoaded] = useState(false);
 
-  const confirm = () => {
-    localStorage.setItem(STORAGE_KEY, "true");
-    window.dispatchEvent(new Event(LOCAL_EVENT)); // <- заставляет useSyncExternalStore перечитать снапшот в этой же вкладке
+  useEffect(() => {
+    const isVerified = localStorage.getItem("IS_VERIFIED");
+    if (isVerified) {
+      setVerified(true);
+      setDeclined(false);
+    }
+    setLoaded(true);
+  }, []);
+
+  const accept = () => {
+    setVerified(true);
+    localStorage.setItem("IS_VERIFIED", "true");
   };
 
   const decline = () => {
+    setVerified(false);
+    localStorage.removeItem("IS_VERIFIED");
     setDeclined(true);
   };
+
+  if (!loaded) {
+    return (
+      <div className="min-h-screen bg-brandBg flex flex-col items-center justify-center gap-4">
+        {/* Minimalist dual-ring spinner */}
+        <div className="relative w-10 h-10 flex items-center justify-center">
+          {/* Subtle static outer track */}
+          <div className="absolute inset-0 rounded-full border border-white/10" />
+
+          {/* Rotating mint accent arc */}
+          <div className="w-10 h-10 rounded-full border-2 border-transparent border-t-clinicalMint border-r-clinicalMint/30 animate-spin" />
+        </div>
+
+        {/* Optional micro label matching your mono tech aesthetic */}
+        <span className="text-[9px] font-mono tracking-[0.3em] text-zinc-600 uppercase animate-pulse">
+          [ SYSTEM_INITIALIZING ]
+        </span>
+      </div>
+    );
+  }
 
   if (declined) {
     return (
@@ -85,7 +98,7 @@ const AgeGate = ({ children }: { children: React.ReactNode }) => {
 
             <div className="flex flex-col gap-3">
               <button
-                onClick={confirm}
+                onClick={accept}
                 className="w-full rounded-full bg-clinicalMint py-3 text-xs font-semibold uppercase tracking-[0.2em] text-black transition hover:shadow-clinical-glow"
               >
                 Mam 18 lat — wejdź

@@ -80,7 +80,7 @@ const Collection = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.6 }}
             transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-brandGray max-w-sm text-sm leading-relaxed font-light"
+            className="text-brandGray max-w-sm text-sm leading-relaxed font-normal"
           >
             Koncepcyjne portfolio wyselekcjonowane pod kątem najwyższych walorów
             smakowych i estetycznych.
@@ -103,7 +103,7 @@ const Collection = () => {
               className="gap-4 group bg-brandCard rounded-[24px] p-8 border border-white/[0.02] hover:border-white/10 transition-colors duration-500 flex flex-col justify-between h-[450px]"
             >
               <div className="flex justify-between items-start">
-                <span className="text-[10px] font-mono text-zinc-600">
+                <span className="text-[11px] font-mono text-zinc-600 font-bold">
                   {code}
                 </span>
                 <Icon className="w-4 h-4 text-zinc-600" />
@@ -128,7 +128,7 @@ const Collection = () => {
                 <h3 className="text-sm font-semibold tracking-[0.1em] uppercase">
                   {title}
                 </h3>
-                <p className="text-[11px] text-zinc-500 font-light mt-1.5">
+                <p className="text-[12px] text-zinc-500 font-normal mt-1.5">
                   {desc}
                 </p>
               </div>

@@ -144,7 +144,7 @@ export default function PopularProducts() {
                   className="bg-brandCard border border-white/[0.03] hover:border-white/20 rounded-[24px] p-5 flex flex-col justify-between h-[420px] transition-colors duration-500 group relative"
                 >
                   <div className="flex justify-between items-center z-10">
-                    <span className="text-[9px] font-mono tracking-widest text-zinc-500 uppercase">
+                    <span className="text-[11px] font-mono tracking-widest text-zinc-500 uppercase font-bold">
                       {product.category}
                     </span>
                     {product.tag && (
