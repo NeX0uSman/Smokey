@@ -26,8 +26,13 @@ const Hero = () => {
 
       <div className="max-w-7xl mx-auto px-8 w-full h-auto md:h-screen flex flex-col justify-between py-24 relative z-10">
         {/* Top meta info */}
-        <motion.div variants={item} className="hidden lg:block text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-medium mt-10">
-          <span>[ CONCEPT 01 — POZNAŃ & OKOLICE ] </span>
+        <motion.div
+          variants={item}
+          initial="hidden"
+          animate="show"
+          className="hidden lg:block items-start text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-medium mt-10"
+        >
+          <span>[ CONCEPT 01 — POZNAŃ & OKOLICE ]</span>
           <span className="text-right">AESTHETICS / PREMIUM VAPING</span>
         </motion.div>
 
