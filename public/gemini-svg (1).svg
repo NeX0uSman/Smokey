@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Тень для текста Smokey -->
+    <filter id="drop-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    
+    <!-- Тень для облака -->
+    <filter id="cloud-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- ВЕКТОРНОЕ ОБЛАКО -->
+  <g filter="url(#cloud-shadow)">
+    <path d="M 200,180 
+             A 35,35 0 0,1 250,150 
+             A 45,45 0 0,1 320,150 
+             A 40,40 0 0,1 370,190 
+             A 35,35 0 0,1 390,240 
+             A 40,40 0 0,1 380,300 
+             A 45,45 0 0,1 330,350 
+             A 40,40 0 0,1 260,360 
+             A 45,45 0 0,1 190,340 
+             A 40,40 0 0,1 140,290 
+             A 35,35 0 0,1 150,230 
+             A 40,40 0 0,1 200,180 Z" 
+          fill="#FAFAFA" stroke="#D1D5DB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Внутренние линии деталей облака -->
+    <path d="M 180,260 A 30,30 0 0,0 230,290" fill="none" stroke="#E5E7EB" stroke-width="2"/>
+    <path d="M 280,330 A 35,35 0 0,0 340,310" fill="none" stroke="#E5E7EB" stroke-width="2"/>
+    <path d="M 220,180 A 30,30 0 0,1 280,185" fill="none" stroke="#E5E7EB" stroke-width="2"/>
+  </g>
+
+  <!-- ИСКРЫ / ЗВЕЗДЫ -->
+  <!-- Черные звезды -->
+  <path d="M 195,145 Q 195,160 180,160 Q 195,160 195,175 Q 195,160 210,160 Q 195,160 195,145 Z" fill="#111113"/>
+  <path d="M 380,180 Q 380,192 368,192 Q 380,192 380,204 Q 380,192 392,192 Q 380,192 380,180 Z" fill="#111113"/>
+  <path d="M 120,325 Q 120,337 108,337 Q 120,337 120,349 Q 120,337 132,337 Q 120,337 120,325 Z" fill="#111113"/>
+  <path d="M 235,128 Q 235,133 230,133 Q 235,133 235,138 Q 235,133 240,133 Q 235,133 235,128 Z" fill="#111113"/>
+
+  <!-- Розовые звезды (Magenta/Pink) -->
+  <path d="M 335,130 Q 335,148 317,148 Q 335,148 335,166 Q 335,148 353,148 Q 335,148 335,130 Z" fill="#A21D6B"/>
+  <path d="M 350,330 Q 350,345 335,345 Q 350,345 350,360 Q 350,345 365,345 Q 350,345 350,330 Z" fill="#A21D6B"/>
+  <path d="M 170,200 Q 170,206 164,206 Q 170,206 170,212 Q 170,206 176,206 Q 170,206 170,200 Z" fill="#A21D6B"/>
+
+  <!-- ТЕКСТ VAPE SHOP (Сохранен и четко виден) -->
+  <text x="250" y="218" 
+        text-anchor="middle" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="13" 
+        font-weight="700" 
+        letter-spacing="3" 
+        fill="#374151">VAPE SHOP</text>
+
+  <!-- ОСНОВНОЙ ТЕКСТ SMOKEY (Кастомный шрифт/крупный) -->
+  <g filter="url(#drop-shadow)">
+    <text x="250" y="285" 
+          text-anchor="middle" 
+          font-family="'Pacifico', 'Brush Script MT', 'Grand Hotel', cursive, sans-serif" 
+          font-size="82" 
+          font-weight="bold" 
+          fill="#18181B">Smokey</text>
+  </g>
+</svg>

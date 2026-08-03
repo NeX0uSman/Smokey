@@ -12,15 +12,15 @@ const faqData = [
   },
   {
     id: 2,
-    question: "W jaki sposób Smokey weryfikuje jakość płynów?",
+    question: "Jak Smokey dobiera dostawców?",
     answer:
-      "Współpracujemy wyłącznie z producentami, których produkty przechodzą restrykcyjne testy w niezależnych laboratoriach chemicznych i posiadają pełną certyfikację na rynek Unii Europejskiej.",
+      "Współpracujemy wyłącznie ze zweryfikowanymi, licencjonowanymi dostawcami działającymi zgodnie z wymogami rynku Unii Europejskiej.",
   },
   {
     id: 3,
-    question: "Czy urządzenia posiadają fabryczną gwarancję?",
+    question: "Czy mogę liczyć na wsparcie po zakupie?",
     answer:
-      "Tak. Wszystkie zakupione u nas pod-systemy i mody objęte są pełnym wsparciem gwarancyjnym. Zachowaj paragon lub potwierdzenie płatności w celu ewentualnego serwisu.",
+      "Tak. Oferujemy pełne wsparcie posprzedażowe dla klientów naszych salonów. Zachowaj paragon lub potwierdzenie płatności w celu ewentualnego serwisu.",
   },
 ];
 
@@ -66,8 +66,7 @@ const FAQ = () => {
               Pytania i Odpowiedzi
             </h2>
             <p className="text-brandGray font-light text-sm leading-relaxed">
-              Chcemy, aby proces zakupu oraz użytkowania naszych urządzeń był w
-              pełni przejrzysty.
+              Chcemy, aby kontakt z naszymi salonami był w pełni przejrzysty.
             </p>
             <div className="p-6 rounded-2xl bg-brandCard border border-white/[0.03] inline-block w-full">
               <p className="text-xs text-zinc-500 leading-relaxed mb-4">

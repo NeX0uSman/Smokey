@@ -27,7 +27,6 @@ const POPULAR_PRODUCTS: Product[] = [
     category: "Liquidy i Sole",
     price: "39 PLN",
     image: "/selekcja/liquidMiss.jpg",
-    tag: "BESTSELLER",
   },
   {
     id: "2",
@@ -35,29 +34,27 @@ const POPULAR_PRODUCTS: Product[] = [
     category: "System Pod",
     price: "149 PLN",
     image: "/selekcja/OXVA Xlim Pro 2.jpg",
-    tag: "NOWOŚĆ",
   },
   {
     id: "3",
-    name: "Lost Mary BM6000",
-    category: "System Big Puff (6000)",
-    price: "89 PLN",
-    image: "/selekcja/LostMaryBM6000.jpg",
-    tag: "TOP SELEKCJA",
-  },
-  {
-    id: "4",
     name: "Liquid WILD SALT",
     category: "Liquidy i Sole",
     price: "29 PLN",
     image: "/selekcja/liquidSalt.jpg",
   },
   {
-    id: "5",
+    id: "4",
     name: "Grzałka OXVA NeXLIM",
     category: "Zespoły Grzewcze",
     price: "19 PLN",
     image: "/selekcja/grzalkaOXVA.jpg",
+  },
+    {
+    id: "5",
+    name: "Go Bears Drops (A26)",
+    category: "Liquidy i Sole",
+    price: "39 PLN",
+    image: "/selekcja/BearsDrops.jpg",
   },
 ];
 

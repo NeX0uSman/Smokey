@@ -32,8 +32,8 @@ const Hero = () => {
           animate="show"
           className="hidden lg:block items-start text-zinc-500 text-[10px] tracking-[0.25em] uppercase font-medium mt-10"
         >
-          <span>[ CONCEPT 01 — POZNAŃ & OKOLICE ]</span>
-          <span className="text-right">AESTHETICS / PREMIUM VAPING</span>
+          <span>[ CONCEPT 01 — POZNAŃ & OKOLICE ] </span>
+          <span className="text-right">POZNAŃ / 4 LOKALIZACJE</span>
         </motion.div>
 
         {/* Central Layout (50/50) */}
@@ -104,50 +104,40 @@ const Hero = () => {
                 delay: 0.3,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className="relative w-72 md:w-80"
+              className="relative w-72 md:w-80 group cursor-pointer"
             >
+              <div className="absolute -inset-0.5 bg-gradient-to-r from-clinicalMint/20 to-white/10 rounded-[34px] blur-xl opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200" />
+
               <motion.div
-                animate={{ y: [0, -6, 0] }}
+                animate={{ y: [0, -8, 0] }}
                 transition={{
                   duration: 4,
                   repeat: Infinity,
                   ease: "easeInOut",
-                  delay: 1.1, // ждём, пока закончится entrance (0.3 delay + 0.8 duration)
+                  delay: 1.1,
                 }}
-                className="relative bg-brandCard border border-white/[0.03] rounded-[32px] p-1 flex flex-col justify-between overflow-hidden group shadow-[0_30px_100px_rgba(0,0,0,0.85)]"
+                className="relative bg-[#0E0E11]/90 backdrop-blur-xl border border-white/10 rounded-[32px] p-6 flex flex-col justify-between overflow-hidden shadow-2xl"
               >
-                {/* Swiatło studyjne padające z góry */}
-                <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white/[0.04] to-transparent"></div>
-
-                {/* Karta produktu - Header */}
-                <div className="p-6 flex justify-between items-center z-10">
-                  <span className="text-[10px] tracking-[0.25em] text-zinc-500 font-medium font-mono">
-                    SERIES_01
+                <div className="flex justify-between items-center">
+                  <span className="text-[10px] font-mono tracking-widest text-zinc-400 uppercase">
+                    [ BRAND SHOWCASE ]
                   </span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-clinicalMint shadow-[0_0_8px_#E2F9F5]"></span>
+                  <span className="w-2 h-2 rounded-full bg-clinicalMint animate-pulse" />
                 </div>
 
-                {/* Bryła urządzenia */}
-                <div className="my-auto flex justify-center relative">
-                  <div className="absolute -bottom-4 w-32 h-2 bg-black blur-md opacity-80"></div>
+                <div className="my-8 relative flex justify-center items-center py-4">
                   <Image
-                    src={"/elfbar.jpg"}
+                    src={"/gemini-svg (1).svg"}
                     alt="vape"
-                    width={400}
-                    height={100}
-                    className="rounded-2xl"
-                    loading="eager"
+                    width={280}
+                    height={280}
+                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-110 bg-white rounded-2xl"
                   />
                 </div>
 
-                {/* Karta produktu - Footer */}
-                <div className="p-6 border-t border-white/[0.02] flex justify-between items-center z-10">
-                  <span className="text-[12px] text-zinc-400 tracking-wide font-medium">
-                    Elfbar ELFX 2
-                  </span>
-                  <span className="text-xs font-semibold text-white tracking-wider">
-                    79 PLN
-                  </span>
+                <div className="pt-4 border-t border-white/5 flex items-center justify-between text-xs text-zinc-400">
+                  <span>Oficjalny Asortyment</span>
+                  <span className="font-mono text-white">2026</span>
                 </div>
               </motion.div>
             </motion.div>

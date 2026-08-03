@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#E2F9F5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E2F9F5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="#0A0A0C"/>
+  <rect width="400" height="300" fill="url(#glow3)"/>
+  <!-- abstract droplet silhouette, no branding, no packaging -->
+  <path d="M200 90 C 230 140, 250 165, 250 195 C 250 225, 228 245, 200 245 C 172 245, 150 225, 150 195 C 150 165, 170 140, 200 90 Z"
+        fill="none" stroke="#E2F9F5" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M200 130 C 215 155, 225 170, 225 190"
+        fill="none" stroke="#E2F9F5" stroke-opacity="0.3" stroke-width="1"/>
+</svg>

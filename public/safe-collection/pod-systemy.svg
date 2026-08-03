@@ -1,0 +1,21 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#E2F9F5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E2F9F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2F9F5" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#E2F9F5" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#0A0A0C"/>
+  <rect width="400" height="300" fill="url(#glow1)"/>
+  <!-- abstract concentric rings, evokes precision/systems without depicting a product -->
+  <circle cx="200" cy="150" r="90" fill="none" stroke="url(#line1)" stroke-width="1"/>
+  <circle cx="200" cy="150" r="60" fill="none" stroke="url(#line1)" stroke-width="1"/>
+  <circle cx="200" cy="150" r="30" fill="none" stroke="#E2F9F5" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="200" cy="150" r="3" fill="#E2F9F5"/>
+  <line x1="200" y1="20" x2="200" y2="60" stroke="#E2F9F5" stroke-opacity="0.3" stroke-width="1"/>
+  <line x1="200" y1="240" x2="200" y2="280" stroke="#E2F9F5" stroke-opacity="0.3" stroke-width="1"/>
+</svg>

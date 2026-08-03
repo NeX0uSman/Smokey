@@ -15,7 +15,6 @@ export default function SmokeyApp() {
       <div className="bg-brandBg text-white text-sm tracking-wide selection:bg-clinicalMint selection:text-black antialiased min-h-screen">
         <Header />
         <Hero />
-        <PopularProducts/>
         <BrandLine />
         <Collection />
         <Manifest />

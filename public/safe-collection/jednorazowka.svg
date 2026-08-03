@@ -1,0 +1,20 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow2" cx="50%" cy="60%" r="60%">
+      <stop offset="0%" stop-color="#E2F9F5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#E2F9F5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="#0A0A0C"/>
+  <rect width="400" height="300" fill="url(#glow2)"/>
+  <!-- floating abstract particles, evokes lightness/mobility -->
+  <g fill="#E2F9F5">
+    <circle cx="140" cy="110" r="3" opacity="0.6"/>
+    <circle cx="200" cy="150" r="5" opacity="0.9"/>
+    <circle cx="250" cy="90" r="2" opacity="0.4"/>
+    <circle cx="280" cy="180" r="4" opacity="0.7"/>
+    <circle cx="160" cy="200" r="2.5" opacity="0.5"/>
+    <circle cx="230" cy="220" r="3" opacity="0.6"/>
+  </g>
+  <path d="M100 220 Q 200 100 300 220" fill="none" stroke="#E2F9F5" stroke-opacity="0.25" stroke-width="1"/>
+</svg>

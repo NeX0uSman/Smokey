@@ -24,16 +24,16 @@ const categories = [
   {
     code: "C_01",
     icon: Shield,
-    image: "/podsystemy.jpg",
+    image: "/safe-collection/pod-systemy.svg",
     alt: "pod_systemy",
     objectPosition: "object-top",
     title: "Pod Systemy",
-    desc: "Trwałość, redukcja formy i czystość profilu smakowego.",
+    desc: "Dobór sprzętu dopasowany do Twoich potrzeb.",
   },
   {
     code: "C_02",
     icon: Zap,
-    image: "/jednorazowka.jpg",
+    image: "/safe-collection/jednorazowka.svg",
     alt: "jednorazowka",
     title: "Jednorazówki",
     desc: "Niezrównany komfort i mobilność bez kompromisów.",
@@ -41,7 +41,7 @@ const categories = [
   {
     code: "C_03",
     icon: Droplet,
-    image: "/liquidy.jpg",
+    image: "/safe-collection/liquidy.svg",
     alt: "liquidy",
     title: "Liquidy & Premixy",
     desc: "Szeroki wybór dostępny na miejscu w salonie.",
@@ -49,7 +49,7 @@ const categories = [
   {
     code: "C_04",
     icon: Sliders,
-    image: "/akcesoria.png",
+    image: "/safe-collection/akcesoria.svg",
     alt: "akcesoria",
     title: "Akcesoria",
     desc: "Niezbędne komponenty dla nieprzerwanej, bezbłędnej eksploatacji.",
@@ -71,7 +71,7 @@ const Collection = () => {
               [ 01_CATEGORIES ]
             </span>
             <h2 className="text-3xl md:text-5xl font-light tracking-tight uppercase mt-4">
-              EKOSYSTEM PRODUKTÓW
+              CO OFERUJEMY
             </h2>
           </motion.div>
 

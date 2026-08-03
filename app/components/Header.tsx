@@ -37,7 +37,6 @@ const Header = () => {
   }, [isOpen]);
 
   const navLinks = [
-    { href: "#popular", label: "SELEKCJA" },
     { href: "#kolekcja", label: "KOLEKCJA" },
     { href: "#manifest", label: "MANIFEST" },
     { href: "#lokalizacje", label: "SALONY" },
