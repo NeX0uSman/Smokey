@@ -68,8 +68,8 @@ const Hero = () => {
               className="text-brandGray text-sm md:text-base font-light max-w-md leading-relaxed"
             >
               Najbardziej sterylny koncept vape shopów w aglomeracji
-              poznańskiej. Oryginalny sprzęt, certyfikowane liquidy i
-              profesjonalne doradztwo — bez zbędnego szumu.
+              poznańskiej. Profesjonalne doradztwo i dyskretna obsługa — bez
+              zbędnego szumu.
             </motion.p>
             <motion.div
               variants={container}

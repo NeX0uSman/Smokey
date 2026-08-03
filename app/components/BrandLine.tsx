@@ -37,7 +37,7 @@ const BrandLine = () => {
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="text-xs font-semibold tracking-[0.3em] text-white uppercase"
         >
-          [ AUTORYZOWANE PRODUKTY ]
+          [ AUTORYZOWANY DYSTRYBUTOR ]
         </motion.span>
 
         <motion.div
@@ -47,23 +47,7 @@ const BrandLine = () => {
           viewport={{ once: true, amount: 0.4 }}
           className="flex flex-wrap flex-row justify-center items-center gap-x-16 gap-y-6 text-sm font-light tracking-[0.2em] uppercase"
         >
-          {brands.map((brand) => (
-            <motion.div
-              key={brand.alt}
-              variants={item}
-              whileHover={{ scale: 1.08 }}
-              transition={{ duration: 0.35 }}
-              className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
-            >
-              <Image
-                src={brand.src}
-                alt={brand.alt}
-                width={200}
-                height={60}
-                className="h-12 w-auto object-contain rounded-2xl"
-              />
-            </motion.div>
-          ))}
+          <p>Współpracujemy wyłącznie z licencjonowanymi producentami.</p>
         </motion.div>
       </div>
     </section>

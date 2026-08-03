@@ -29,12 +29,12 @@ const pillars = [
   {
     code: "01 / CERTYFIKACJA",
     title: "100% Autentyczność",
-    desc: "Każdy produkt posiada kody weryfikacyjne i oryginalne plomby gwarancyjne producenta.",
+    desc: "Nasza oferta pochodzi wyłącznie od licencjonowanych dostawców",
   },
   {
     code: "02 / KONTROLA",
     title: "Laboratoryjna jakość",
-    desc: "Wprowadzamy do sprzedaży wyłącznie płyny posiadające akredytowane atesty składu chemicznego.",
+    desc: "Współpracujemy wyłącznie ze zweryfikowanymi, licencjonowanymi dostawcami.",
   },
   {
     code: "03 / WSPARCIE",
@@ -83,7 +83,7 @@ const Manifest = () => {
         >
           Wykluczamy niezweryfikowane źródła. Jako{" "}
           <strong className="text-white font-medium">Smokey</strong>{" "}
-          gwarantujemy, że każde pojedyncze urządzenie oraz płyn na naszych
+          gwarantujemy, że każdy towar na naszych
           półkach pochodzą bezpośrednio od licencjonowanych i certyfikowanych
           producentów.
         </motion.p>

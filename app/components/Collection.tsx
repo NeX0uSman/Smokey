@@ -44,7 +44,7 @@ const categories = [
     image: "/liquidy.jpg",
     alt: "liquidy",
     title: "Liquidy & Premixy",
-    desc: "Głębokie kompozycje aromatów stworzone przez najlepszych miksologów.",
+    desc: "Szeroki wybór dostępny na miejscu w salonie.",
   },
   {
     code: "C_04",
@@ -82,8 +82,7 @@ const Collection = () => {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             className="text-brandGray max-w-sm text-sm leading-relaxed font-normal"
           >
-            Koncepcyjne portfolio wyselekcjonowane pod kątem najwyższych walorów
-            smakowych i estetycznych.
+            Salony zaprojektowane z myślą o komforcie i profesjonalnej obsłudze.
           </motion.p>
         </div>
 
@@ -94,46 +93,48 @@ const Collection = () => {
           viewport={{ once: true, amount: 0.2 }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
         >
-          {categories.map(({ code, icon: Icon, image, alt, title, desc, objectPosition }) => (
-            <motion.div
-              key={code}
-              variants={item}
-              whileHover={{ y: -8 }}
-              transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-              className="gap-4 group bg-brandCard rounded-[24px] p-8 border border-white/[0.02] hover:border-white/10 transition-colors duration-500 flex flex-col justify-between h-[450px]"
-            >
-              <div className="flex justify-between items-start">
-                <span className="text-[11px] font-mono text-zinc-600 font-bold">
-                  {code}
-                </span>
-                <Icon className="w-4 h-4 text-zinc-600" />
-              </div>
+          {categories.map(
+            ({ code, icon: Icon, image, alt, title, desc, objectPosition }) => (
+              <motion.div
+                key={code}
+                variants={item}
+                whileHover={{ y: -8 }}
+                transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+                className="gap-4 group bg-brandCard rounded-[24px] p-8 border border-white/[0.02] hover:border-white/10 transition-colors duration-500 flex flex-col justify-between h-[450px]"
+              >
+                <div className="flex justify-between items-start">
+                  <span className="text-[11px] font-mono text-zinc-600 font-bold">
+                    {code}
+                  </span>
+                  <Icon className="w-4 h-4 text-zinc-600" />
+                </div>
 
-              <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden">
-                <motion.div
-                  whileHover={{ scale: 1.06 }}
-                  transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                  className="relative w-full h-full"
-                >
-<Image
-  src={image}
-  alt={alt}
-  fill
-  sizes="(max-width: 768px) 50vw, 25vw"
-  className={`object-cover ${objectPosition ?? "object-center"}`}
-/>
-                </motion.div>
-              </div>
-              <div>
-                <h3 className="text-sm font-semibold tracking-[0.1em] uppercase">
-                  {title}
-                </h3>
-                <p className="text-[12px] text-zinc-500 font-normal mt-1.5">
-                  {desc}
-                </p>
-              </div>
-            </motion.div>
-          ))}
+                <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden">
+                  <motion.div
+                    whileHover={{ scale: 1.06 }}
+                    transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                    className="relative w-full h-full"
+                  >
+                    <Image
+                      src={image}
+                      alt={alt}
+                      fill
+                      sizes="(max-width: 768px) 50vw, 25vw"
+                      className={`object-cover ${objectPosition ?? "object-center"}`}
+                    />
+                  </motion.div>
+                </div>
+                <div>
+                  <h3 className="text-sm font-semibold tracking-[0.1em] uppercase">
+                    {title}
+                  </h3>
+                  <p className="text-[12px] text-zinc-500 font-normal mt-1.5">
+                    {desc}
+                  </p>
+                </div>
+              </motion.div>
+            ),
+          )}
         </motion.div>
       </div>
     </section>
